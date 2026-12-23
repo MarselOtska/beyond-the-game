@@ -1,5 +1,9 @@
 # Beyond the Game
 
+Cristiano Ronaldo is one of my biggest inspirations. I built this tribute to share the moments in his career that inspire me.
+
+**Developed by [Marsel Otska](https://github.com/MarselOtska).**
+
 An independent bilingual photographic tribute to Cristiano Ronaldo. Open **Beyond-the-Game.html** directly in Chrome for the portable edition. It contains the fonts, photography and model. The studio works offline. Historical citations link to external publications.
 
 ## Web deployment
