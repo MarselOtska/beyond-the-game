@@ -709,6 +709,8 @@ $('#credit').onclick = () =>
   show(
     t('Sources and credits', 'Fontes e créditos'),
     '<h2>Beyond the game</h2><p>' +
+      t('Developed by Marsel Otska.', 'Desenvolvido por Marsel Otska.') +
+      '</p><p>' +
       t(
         'An independent editorial tribute. Photograph selection through 2 July 2026. Historical match records are dated individually. The pitch represents a reading order, not measured player positions.',
         'Homenagem editorial independente. Seleção de imagens até 2 de julho de 2026. Os registos históricos têm datas individuais. O campo representa uma ordem de leitura.',
