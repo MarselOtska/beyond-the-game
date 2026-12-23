@@ -1,0 +1,23 @@
+{
+  "name": "beyond-the-game",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node production/serve.mjs",
+    "start": "node production/serve.mjs",
+    "build": "node studio/sync.mjs && esbuild production/viewer.js --bundle --minify --format=esm --outfile=site/assets/viewer.js && node production/check.mjs",
+    "test": "node studio/test.cjs",
+    "portable": "node production/portable.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "axe-core": "4.14.1",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "1.65.1",
+    "lighthouse": "13.9.1",
+    "spectorjs": "0.9.33"
+  }
+}

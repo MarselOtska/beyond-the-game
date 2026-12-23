@@ -1,0 +1,162 @@
+{
+  "Motionsites-AI/claude-skill": {
+    "license": "NOASSERTION",
+    "desc": "Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# MotionSites Web Builder: a free Claude skill\n\n**Make Claude build award-level, cinematic landing pages instead of average AI layouts.**\n\nAI-built websites tend to look the same because they start from a vague idea and no real media. This skill starts from a **real, finished design** that people already love: Claude picks the one [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder) design that best fits your brief, makes it yours (your copy, colours and media), builds it, then **looks at a s",
+    "status": null
+  },
+  "emilkowalski/skills": {
+    "license": "MIT",
+    "desc": "Skills for Designers and Engineers.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# Skills For Designers and Engineers\n\n[![skills.sh](https://skills.sh/b/emilkowalski/skills)](https://skills.sh/emilkowalski/skills)\n\nFor designers and engineers to help them build better user interfaces.\n\nKnowing whether you made a right choice when it comes to animations, or design in general, is hard. These skills aim to help you get to those right decisions faster.\n\nThey are based on my years of experience working at companies like Vercel and Linear.\n\nAll the skills here are a side-effect of domain-expertise. AI doesn\u2019t replace such experti",
+    "status": null
+  },
+  "mrdoob/three.js": {
+    "license": "MIT",
+    "desc": "JavaScript 3D Library.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# three.js\n\n[![NPM Package][npm]][npm-url]\n[![Build Size][build-size]][build-size-url]\n[![NPM Downloads][npm-downloads]][npmtrends-url]\n[![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url]\n[![Discord][discord]][discord-url]\n\n#### JavaScript 3D library\n\nThe aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. The current builds only include WebGL and WebGPU renderers but SVG and CSS3D renderers are also available as addons.\n\n[Examples](https://threejs.org/examples/) \u2014\n[Docs](https://threejs",
+    "status": null
+  },
+  "pmndrs/react-three-fiber": {
+    "license": "MIT",
+    "desc": "\ud83c\udde8\ud83c\udded A React renderer for Three.js",
+    "archived": false,
+    "readme": 404,
+    "summary": "404: Not Found",
+    "status": null
+  },
+  "pmndrs/drei": {
+    "license": "MIT",
+    "desc": "\ud83e\udd49 useful helpers for react-three-fiber",
+    "archived": false,
+    "readme": 200,
+    "summary": "[![Storybook](https://img.shields.io/static/v1?message=Storybook&style=flat&colorA=000000&colorB=000000&label=&logo=storybook&logoColor=ffffff)](https://drei.pmnd.rs/)\n[![](https://img.shields.io/badge/chromatic-171c23.svg?style=flat&colorA=000000&colorB=000000&logo=chromatic&logoColor=ffffff)](https://www.chromatic.com/library?appId=64a019f36ecd3751d0ada612&branch=master)\n[![Version](https://img.shields.io/npm/v/@react-three/drei?style=flat&colorA=000000&colorB=000000)](https://www.npmjs.com/package/@react-three/drei)\n[![Downloads](https://img",
+    "status": null
+  },
+  "greensock/GSAP": {
+    "license": null,
+    "desc": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# GSAP (GreenSock Animation Platform)\n\n[![GSAP - Animate anything](https://gsap.com/GSAP-share-image.png)](https://gsap.com)\n\nGSAP is a 100% free **framework-agnostic** JavaScript animation library that turns developers into animation superheroes. Build high-performance animations that work in **every** major browser. Animate CSS, SVG, canvas, React, Vue, WebGL, colors, strings, motion paths, generic objects... anything JavaScript can touch! GSAP's ScrollTrigger plugin delivers jaw-dropping scroll-based animations with minimal code. gsap.matchM",
+    "status": null
+  },
+  "darkroomengineering/lenis": {
+    "license": "MIT",
+    "desc": "Smooth scroll as it should be",
+    "archived": false,
+    "readme": 200,
+    "summary": "[![LENIS](https://assets.darkroom.engineering/lenis/banner.gif)](https://github.com/darkroomengineering/lenis)\n\n[![npm](https://img.shields.io/npm/v/lenis?colorA=E30613&colorB=000000\n)](https://www.npmjs.com/package/lenis)\n[![downloads](https://img.shields.io/npm/dm/lenis?colorA=E30613&colorB=000000\n)](https://www.npmjs.com/package/lenis)\n[![size](https://img.shields.io/bundlephobia/minzip/lenis?label=size&colorA=E30613&colorB=000000)](https://bundlephobia.com/package/lenis)\n\n## Introduction\n\nLenis (\"smooth\" in latin) is a lightweight, robust, ",
+    "status": null
+  },
+  "pmndrs/postprocessing": {
+    "license": "Zlib",
+    "desc": "A post processing library for three.js.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# Post Processing\n\n[![CI](https://github.com/pmndrs/postprocessing/actions/workflows/ci.yml/badge.svg)](https://github.com/pmndrs/postprocessing/actions/workflows/ci.yml)\n[![Version](https://badgen.net/npm/v/postprocessing?color=green)](https://www.npmjs.com/package/postprocessing)\n\nA post processing library for [three.js](https://threejs.org/).\n\n*[Demo](https://pmndrs.github.io/postprocessing/public/demo)\u2002\u00b7\u2002[Sandbox](https://stackblitz.com/edit/postprocessing-v6)\u2002\u00b7\u2002[Documentation](https://pmndrs.github.io/postprocessing/public/docs)\u2002\u00b7\u2002[Wiki](h",
+    "status": null
+  },
+  "N8python/n8ao": {
+    "license": "CC0-1.0",
+    "desc": "An efficient and visually pleasing implementation of SSAO with an emphasis on temporal stability and artist control.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# N8AO\n[![npm version](https://img.shields.io/npm/v/n8ao.svg?style=flat-square)](https://www.npmjs.com/package/n8ao)\n[![github](https://flat.badgen.net/badge/icon/github?icon=github&label)](https://github.com/n8python/n8ao/)\n[![twitter](https://flat.badgen.net/badge/twitter/@n8programs/?icon&label)](https://twitter.com/n8programs)\n\nAn efficient and visually pleasing implementation of SSAO with an emphasis on temporal stability and artist control.\n\nAO is critical for creating a sense of depth in any 3D scene, and it does so by darkening parts of",
+    "status": null
+  },
+  "zeux/meshoptimizer": {
+    "license": "MIT",
+    "desc": "Mesh optimization library that makes meshes smaller and faster to render",
+    "archived": false,
+    "readme": 200,
+    "summary": "# \ud83d\udc07 meshoptimizer [![Actions Status](https://github.com/zeux/meshoptimizer/workflows/build/badge.svg)](https://github.com/zeux/meshoptimizer/actions) [![codecov.io](https://codecov.io/github/zeux/meshoptimizer/coverage.svg?branch=master)](https://codecov.io/github/zeux/meshoptimizer?branch=master) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![GitHub](https://img.shields.io/badge/repo-github-green.svg)](https://github.com/zeux/meshoptimizer)\n\n## Purpose\n\nWhen a GPU renders triangle meshes, various stages of the GPU p",
+    "status": null
+  },
+  "donmccurdy/glTF-Transform": {
+    "license": "MIT",
+    "desc": "glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# glTF Transform\n\n[![Latest NPM release](https://img.shields.io/npm/v/@gltf-transform/core.svg)](https://www.npmjs.com/package/@gltf-transform/core)\n[![License](https://img.shields.io/badge/license-MIT-007ec6.svg)](https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md)\n[![Build Status](https://github.com/donmccurdy/glTF-Transform/actions/workflows/ci.yml/badge.svg)](https://github.com/donmccurdy/glTF-Transform/actions?query=workflow%3Abuild+branch%3Amain)\n[![Coverage](https://codecov.io/gh/donmccurdy/glTF-Transform/branch/main/graph",
+    "status": null
+  },
+  "KhronosGroup/glTF-Validator": {
+    "license": "Apache-2.0",
+    "desc": "Tool to validate glTF assets.",
+    "archived": false,
+    "readme": 200,
+    "summary": "# glTF-Validator [![Build Status](https://github.com/KhronosGroup/glTF-Validator/workflows/CI/badge.svg)](https://github.com/KhronosGroup/glTF-Validator/actions?query=workflow%3ACI)\n\nTool to validate [glTF](https://github.com/KhronosGroup/glTF) assets.\n\nValidation is performed against [glTF 2.0](https://www.khronos.org/registry/glTF/specs/2.0/glTF-2.0.html) specification.\n\nValidator writes a validation report (in JSON-format) with all found issues and asset stats.\n\nLive drag-n-drop tool: https://github.khronos.org/glTF-Validator\n\nNPM package: h",
+    "status": null
+  },
+  "KhronosGroup/KTX-Software": {
+    "license": "NOASSERTION",
+    "desc": "KTX (Khronos Texture) Library and Tools",
+    "archived": false,
+    "readme": 200,
+    "summary": "## The Official Khronos KTX Software Repository\n\n\n| GNU/Linux | iOS, macOS | Web / wasm | Windows | Android | Mingw |\n| :-------: | :--------: | :--------: | :-----: | :-----: | :---: |\n| ![KTX-Software CI](https://github.com/KhronosGroup/KTX-Software/actions/workflows/linux.yml/badge.svg) | ![KTX-Software CI](https://github.com/KhronosGroup/KTX-Software/actions/workflows/macos.yml/badge.svg) | ![KTX-Software CI](https://github.com/KhronosGroup/KTX-Software/actions/workflows/web.yml/badge.svg) | ![KTX-Software CI](https://github.com/KhronosGrou",
+    "status": null
+  },
+  "BabylonJS/Spector.js": {
+    "license": "MIT",
+    "desc": "Explore and Troubleshoot your WebGL scenes with ease.",
+    "archived": false,
+    "readme": 404,
+    "summary": "404: Not Found",
+    "status": null
+  },
+  "microsoft/playwright": {
+    "license": "Apache-2.0",
+    "desc": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+    "archived": false,
+    "readme": 200,
+    "summary": "# \ud83c\udfad Playwright\n\n[![npm version](https://img.shields.io/npm/v/playwright.svg)](https://www.npmjs.com/package/playwright) [![Chromium version](https://img.shields.io/badge/chromium-161.0.8219.4-blue.svg?logo=google-chrome)](https://www.chromium.org/Home) [![Firefox version](https://img.shields.io/badge/firefox-162.0.1-blue.svg?logo=firefoxbrowser)](https://www.mozilla.org/en-US/firefox/new/) [![WebKit version](https://img.shields.io/badge/webkit-27.2-blue.svg?logo=safari)](https://webkit.org/) [![Join Discord](https://img.shields.io/badge/join-di",
+    "status": null
+  },
+  "GoogleChrome/lighthouse": {
+    "license": "Apache-2.0",
+    "desc": "Automated auditing, performance metrics, and best practices for the web.",
+    "archived": false,
+    "readme": 404,
+    "summary": "404: Not Found",
+    "status": null
+  },
+  "dequelabs/axe-core": {
+    "license": "MPL-2.0",
+    "desc": "Accessibility engine for automated Web UI testing",
+    "archived": false,
+    "readme": 200,
+    "summary": "# axe-core\n\n[![License](https://img.shields.io/npm/l/axe-core.svg?color=c41)](LICENSE)\n[![Version](https://img.shields.io/npm/v/axe-core.svg)](https://www.npmjs.com/package/axe-core)\n[![NPM downloads](https://img.shields.io/npm/dw/axe-core.svg?color=080)![](https://img.shields.io/npm/dy/axe-core.svg?color=080&label=)](https://npm-stat.com/charts.html?package=axe-core&from=2017-01-01)\n[![Commits](https://img.shields.io/github/commit-activity/y/dequelabs/axe-core.svg)](https://github.com/dequelabs/axe-core/commits/develop)\n[![GitHub contributors]",
+    "status": null
+  },
+  "https://thebookofshaders.com/": {
+    "status": 200,
+    "summary": "The Book of Shaders \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 - Bahasa Indonesia - Ti\u1ebfng Vi\u1ec7t - \u65e5\u672c\u8a9e - \u4e2d\u6587\u7248 - \ud55c\uad6d\uc5b4 - Espa\u00f1ol - Portugues - Fran\u00e7ais - Italiano - Deutsch - \u0420\u0443\u0441\u0441\u043a\u0438\u0439 - Polski - T\u00fcrk\u00e7e - English The Book of Shaders by Patricio Gonzalez Vivo and Jen Lowe This is a gentle step-by-step guide through the abstract and complex universe of Fragment Shaders. Contents About this book Getting started What is a shader? \u201cHello world!\u201d Uniforms Running your shader Algorithmic drawing Shaping functions Colors Shapes Matrices Patterns Generative designs Random Noise Cellular noise Fractional brownian motion Fractals Image process"
+  },
+  "https://practicaltypography.com/": {
+    "status": 200,
+    "summary": "Butterick\u2019s Practical Typography But\u00adt\u00ader\u00adick\u2019s Prac\u00adti\u00adcal Ty\u00adpog\u00adra\u00adphy 2nd edition But\u00adt\u00ader\u00adick\u2019s Prac\u00adti\u00adcal Typography Typography in ten minutes Summary of key rules Start introduction how to use this book acknowledgments about Matthew Butterick legal Please pay for this book how to pay for this book why you should pay MB fonts Why typography matters what is typography? who is typography for? why does typography matter? what is good typography? where do the rules come from? Type composition straight and curly quotes one space between sentences question marks and exclamation points emotico"
+  },
+  "https://www.pbr-book.org/": {
+    "status": 200,
+    "summary": "Physically Based Rendering: From Theory to Implementation Physically Based Rendering: From Theory To Implementation Matt Pharr, Wenzel Jakob, and Greg Humphreys Photorealistic computer graphics are ubiquitous in today's world, widely used in movies and video games as well as product design and architecture. Physically based approaches to rendering, where an accurate modeling of the physics of light scattering is at the heart of image synthesis, offer both visual realism and predictability. Now in a comprehensively updated new edition, this best-selling computer graphics textbook sets the stand"
+  },
+  "https://www.realtimerendering.com/": {
+    "status": 403,
+    "summary": "Just a moment... Enable JavaScript and cookies to continue"
+  },
+  "https://www.3drender.com/light/": {
+    "status": 200,
+    "summary": "Digital Lighting & Rendering 3nd Edition Digital Lighting & Rendering: Third Edition Order from Amazon Get the Kindle Edition Related Links: Lighting Challenge Scenes Color Temperature Chart Monitor Calibration Archives (original tutorials) The Third Edition of Digital Lighting & Rendering by Jeremy Birn teaches you to apply Hollywood lighting techniques in any 3D program. This is a complete replacement for the first or second editions, covering all the topics with new examples, details, and explanations. The new book provides plain-English explanations of the latest lighting, rendering, and 3"
+  },
+  "https://egor.digital/blog/how-i-built-monet-100/": {
+    "status": 200,
+    "summary": "How I built Monet 100 with Blender and Three.js \u00b7 Egor Galiy Egor Galiy Cases Blog Email Blog How I built Monet 100: walking on water through Monet's paintings with Blender and Three.js 27 November 2026 \u00b7 Egor Galiy, design engineer Claude Monet died at Giverny on 5 December 1926. For the centenary I made Monet 100 : a 3D gallery where you step through the door of the house at Giverny, walk on the water through seven of his paintings and end up in the room of Water Lilies. On 6 December 2026 it got Site of the Day on Awwwards . I'm a design engineer, and I did the concept, 3D, design and front-end myself. Here's how it's built, and the decisions that mattered most. The finished site: the hall on the water, with the Water Lilies room at the end. The idea: Monet's cataracts In the last years of his life Monet saw the world through cataracts. His sight clouded and his colours drifted towards yellow. That became the main metaphor of the site. When you walk through the portal, the picture clouds over the way his sight did. The texts don't just disappear, they dissolve with the same effect. And the yellow-white tones of the transitions are the colours he saw at the end. Almost nobody notices it, but it's the reason every effect looks the way it does. Two halves: a Blender pipeline and a Three.js app The project is two separate parts: A Python pipeline that drives Blender. It builds the gallery, bakes the lighting and exports one compressed glTF file. A Three.js app that loads that file and turns page scroll into a walk. Keeping them apart meant I could change the space without touching the web code, and change the web code without reopening Blender. Pictures before geometry The idea was clear in my head early: you stand on the bridge over the water-lily pond, then walk into Monet's memories through his house. To pin down the architecture and the style, I generated it first. I used ChatGPT for the images. Other models have a style I like more, but ChatGPT keeps small details and can draw precise schemes, and here I needed precision. First came renders of the main spaces, then the drawings: a floor plan with the camera path, a cross-section and an isometric view. One of the first concept images: the gallery on the water. The generated floor plan, with the camera path through the reflecting pool into the oval room. The cross-section. The isometric view. Claude builds the scene, I direct it I gave those drawings to Claude, and it wrote the Python scripts that drive Blender. I never modelled the gallery by hand. A chain of scripts does it: build the geometry from the plans; set materials, cameras and the spline the visitor walks along; bake the lighting into lightmaps with Cycles; denoise the bakes; export glTF, compress it with Meshopt, and run the Khronos glTF validator on the result. This paid off every time the plans changed. Instead of remodelling, I edited the plan and rebuilt the whole scene in one run. The validator step caught broken exports before they reached the site. The geometry straight out of the scripts, before materials and light. The first results were bad. The architecture needed a lot of fixing, and the picture was flat and unrealistic, with poor textures. One of the first builds in the browser: flat light, empty frames, wrong proportions. Making it look right took most of the project. I sent Claude reference renders of how the textures and the light should look, and told it exactly what to change and with which technique: much more contrast in the shadows here, a different material there. So in a way I did it all by hand, just with Claude's hands. AI tools can't make a space look right on their own yet. You still need the eye to see what's wrong and enough craft to know how to fix it. Baked light is what makes it run on a phone Real-time global illumination in a browser is too expensive for most phones. So the walls carry lightmaps: the lighting is computed once, offline, and the browser only displays it. That's how the space looks photoreal and still runs on a phone. Loading is plain Three.js with the Meshopt decoder: import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';\nimport { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';\n\nconst loader = new GLTFLoader(manager); // a LoadingManager drives the \"n / total\" preloader\nloader.setMeshoptDecoder(MeshoptDecoder); Two renderer settings matter more than they look: renderer.toneMapping = THREE.ACESFilmicToneMapping;\nrenderer.setPixelRatio(Math.min(window.devicePixelRatio, 2)); Capping the pixel ratio at 2 is the cheapest performance win in the project. Above that you pay a lot of GPU for no visible difference. Scroll is the walk The page has a very tall scroll container. GSAP ScrollTrigger turns scroll progress into a number from 0 to 1, and that number picks a point on a CatmullRomCurve3 that passes by every painting: const path = new THREE.CatmullRomCurve3(points); // one point near each painting\nlet target = 0, current = 0;\n\nScrollTrigger.create({\n  trigger: '#journey',\n  start: 'top top',\n  end: 'bottom bottom',\n  onUpdate: (self) => { target = self.progress; },\n});\n\nfunction tick() {\n  current += (target - current) * 0.08; // ease towards the goal instead of jumping\n  camera.position.copy(path.getPointAt(current));\n  // ...look-at logic, render\n} The easing line is small but important. Without it, trackpad scroll makes the camera stutter. With it, the walk feels like a walk. Clicking a painting A Raycaster finds the painting under the cursor, highlights it and shows a caption. A click flies the camera up to it with a blurred background, and Escape goes back. One detail that saved a lot of frustration: a click only counts if the pointer moved less than 6 px between down and up. Otherwise every drag to look around would open a painting. Water you can touch You walk on water, so the water had to be good. It's a Reflector (a real reflection of the scene) with a custom shader on top: an animated normal map for the ripple; a few cursor \"impulses\" that send rings across the surface; water lilies generated in code that sway and drift away from the cursor. Post-processing and sound EffectComposer adds ambient occlusion (N8AO) for soft contact shadows, bloom, a bokeh depth of field on close-ups, and a bit of grain and vignette. Sound uses the Web Audio API with HRTF panning, so each painting gets louder as you walk up to it. It starts on the first interaction, since browsers block autoplay with sound. A lighter path for phones Phones get a separate render path: no AO, no depth of field, no bloom, and the reflection renders once instead of every frame. prefers-reduced-motion is respected. Optimisation is a lot of small settings, and this is where Claude is genuinely good. It took a few iterations. My part was deciding what could be cut and what couldn't, so the phone version stayed lighter without looking worse. The UI (preloader, captions, controls) is a separate layer that only reads the scene's state and never reaches into it. That let me change the interface late in the project without breaking the 3D. What I'd do next KTX2 textures. They're compressed for the GPU, so they'd cut memory use and load time, especially on phones. Open it with sound on: 100yearsmonet.com I'm Egor Galiy, a design engineer working with WebGL, Three.js and Next.js. More work at egor.digital . Case study: Monet 100 WebGL 3D gallery: role, stack and how it was built Three.js WebGL Blender glTF Read next How do you introduce six AI agents in one chat? Egor Galiy Telegram LinkedIn GitHub Email Copy email Back to top"
+  }
+}

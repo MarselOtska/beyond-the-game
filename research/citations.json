@@ -1,0 +1,86 @@
+{
+  "early": {
+    "status": 403,
+    "title": "Just a moment...",
+    "url": "https://www.britannica.com/biography/Cristiano-Ronaldo",
+    "size": 58
+  },
+  "origin": {
+    "status": 200,
+    "title": "Cristiano Ronaldo, do in\u00edcio humilde \u00e0 grandeza no futebol - BOM DIA Su\u00ed\u00e7a",
+    "url": "https://bomdia.ch/cristiano-ronaldo-do-inicio-humilde-a-grandeza-no-futebol/",
+    "size": 9105
+  },
+  "lisbon": {
+    "status": 200,
+    "title": "Sporting Clube de Portugal \u2013 Site Oficial | Not\u00edcias, Bilhetes, Modalidades e S\u00f3cios",
+    "url": "https://www.sporting.pt/en/club/history/legends/cristiano-ronaldo",
+    "size": 43436
+  },
+  "debut": {
+    "status": 200,
+    "title": "Only one Ronaldo as United find new idol | Football | The Guardian",
+    "url": "https://www.theguardian.com/football/2003/aug/17/match.sport5",
+    "size": 7551
+  },
+  "united": {
+    "status": 404,
+    "title": "Manchester United",
+    "url": "https://www.manutd.com/en/players-and-staff/detail/cristiano-ronaldo",
+    "size": 17
+  },
+  "madrid": {
+    "status": 200,
+    "title": "Cristiano Ronaldo Dos Santos Aveiro - History and honours | Official website Real Madrid C.F.",
+    "url": "https://www.realmadrid.com/en-US/the-club/history/football-legends/cristiano-ronaldo-dos-santos-aveiro",
+    "size": 3369
+  },
+  "turin": {
+    "status": 200,
+    "title": "Cristiano Ronaldo hat-trick against Atl\u00e9tico fires Juventus into last eight | Champions League | The Guardian",
+    "url": "https://www.theguardian.com/football/2019/mar/12/juventus-atletico-madrid-champions-league-last-16-second-leg-match-report",
+    "size": 6519
+  },
+  "portugal": {
+    "status": 200,
+    "title": "Portugal 1-0 France (AET) - BBC Sport",
+    "url": "https://www.bbc.com/sport/football/36696772",
+    "size": 14484
+  },
+  "sochi": {
+    "status": 200,
+    "title": "World Cup 2018: Cristiano Ronaldo scores hat-trick as Portugal and Spain draw 3-3 - BBC Sport",
+    "url": "https://www.bbc.com/sport/football/44408323",
+    "size": 12963
+  },
+  "doha": {
+    "status": 200,
+    "title": "Cristiano Ronaldo scores in fifth World Cup as Portugal see off Ghana in thriller | World Cup 2022 | The Guardian",
+    "url": "https://www.theguardian.com/football/2022/nov/24/portugal-ghana-world-cup-group-h-match-report",
+    "size": 8652
+  },
+  "return": {
+    "status": 200,
+    "title": "Cristiano Ronaldo twice scores as Manchester United beat Newcastle - BBC Sport",
+    "url": "https://www.bbc.com/sport/football/58437003",
+    "size": 11032
+  },
+  "overhead": {
+    "status": 200,
+    "title": "Cristiano Ronaldo bicycle kick: Night Juventus Stadium rose to applaud Real Madrid forward - BBC Sport",
+    "url": "https://www.bbc.com/sport/football/43636379",
+    "size": 14785
+  },
+  "triumph": {
+    "status": 200,
+    "title": "BBC SPORT | Football | Europe | Man Utd earn dramatic Euro glory",
+    "url": "https://news.bbc.co.uk/sport2/hi/football/europe/7406252.stm",
+    "size": 9617
+  },
+  "sporting": {
+    "status": 200,
+    "title": "Long read: Cristiano Ronaldo's incredible journey to 100 Portugal goals \u2013\u00a0and the all-time international record he broke this year | FourFourTwo",
+    "url": "https://www.fourfourtwo.com/features/cristiano-ronaldo-portugal-100th-goal-international-record-man-utd-real-madrid-juventus-sweden-ali-daei",
+    "size": 38179
+  }
+}

@@ -1,0 +1,15 @@
+const {chromium}=require('playwright'),fs=require('fs');
+const sizes=[[1440,900],[1920,1080],[1024,768],[390,844],[360,800]];
+(async()=>{const browser=await chromium.launch({channel:'chrome',args:['--ignore-certificate-errors']});
+async function study([key,url]){
+const dir='research/second/'+key;fs.mkdirSync(dir,{recursive:true})
+const ctx=await browser.newContext({viewport:{width:1440,height:900},...(key==='bush'?{recordVideo:{dir,size:{width:960,height:600}}}:{})}),p=await ctx.newPage(),dev=await ctx.newCDPSession(p),net=[];
+await dev.send('Performance.enable');await dev.send('Network.enable');dev.on('Network.responseReceived',e=>net.push([e.type,e.response.status,new URL(e.response.url).pathname.slice(-65)]))
+try{await p.goto(url,{waitUntil:'domcontentloaded',timeout:22000});await p.waitForTimeout(5900);
+for(let [width,height] of sizes){
+await p.setViewportSize({width,height});await p.waitForTimeout(450);await p.screenshot({path:dir+'/'+width+'.jpg',quality:82,timeout:6500})
+let data=await p.evaluate(()=>({title:document.title,scroll:document.documentElement.scrollHeight,text:document.body.innerText.slice(0,800),video:document.querySelectorAll('video').length,canvas:document.querySelectorAll('canvas').length,anims:document.getAnimations().slice(0,12).map(a=>[a.animationName,a.effect.getTiming().duration,a.effect.getTiming().easing]),styles:(()=>{const els=[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().top<innerHeight&&e.getBoundingClientRect().bottom>0&&e.getBoundingClientRect().width>0&&(e.matches('canvas,video,svg,img')||e.firstChild?.nodeType===3&&e.firstChild.textContent.trim())).slice(0,23);return els.map(e=>{let s=getComputedStyle(e),b=e.getBoundingClientRect();return [e.tagName,e.className?.baseVal??e.className,e.textContent.trim().slice(0,22),...[b.x,b.y,b.width,b.height].map(Math.round),s.fontFamily,s.fontSize,s.color,s.position]})})()}));fs.writeFileSync(dir+'/'+width+'.json',JSON.stringify(data,null,2))
+if(width===1440){fs.writeFileSync(dir+'/tree.txt',(await p.locator('body').ariaSnapshot({timeout:3000})).slice(0,3500));console.log(key,data.title,data.scroll)}}
+if(key==='bush'||key==='lando'){await p.setViewportSize({width:1440,height:900});for(let y of [500,1200,2300,4200,6800,11000,0]){await p.mouse.wheel(0,y-await p.evaluate(()=>scrollY));await p.waitForTimeout(1050);await p.screenshot({path:dir+'/at-'+y+'.jpg',quality:80});console.log(y,await p.evaluate(()=>scrollY))}}
+}catch(e){console.log(key,e.message.slice(0,140))}finally{fs.writeFileSync(dir+'/devtools.json',JSON.stringify({net,metrics:(await dev.send('Performance.getMetrics')).metrics},null,1));await ctx.close()}}
+let q=Object.entries({bush:'https://bushkoppies.com/',lando:'https://landonorris.com/',fonts:'https://www.awwwards.com/best-free-fonts.html',glsl:'https://thebookofshaders.com/'});await Promise.all([0,1].map(async()=>{while(q.length)await study(q.shift())}));await browser.close()})()

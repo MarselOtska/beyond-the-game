@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Game — Cristiano Ronaldo</title>
+<meta name="description" content="An independent photographic tribute to Cristiano Ronaldo. Seven chapters, a tactical pitch and a photographic archive.">
+<meta name="theme-color" content="#0b0d0c">
+<link rel="icon" href="icon.svg"><link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#career" data-pt="Saltar para a carreira">Skip to career</a>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="brand" viewBox="0 0 123 46"><g transform="translate(12 2) skewX(-15)" fill="currentColor">
+<path d="M37 0H9L0 9V42H29L37 34V27H25V31H12V11H25V16H37Z"/>
+<path fill-rule="evenodd" d="M40 0H75V20L68 26 77 42H63L54 26H52V42H40ZM52 10V17H63V10Z"/>
+<path fill="#d5ef35" d="M78 0H109V10L94 42H80L96 11H78Z"/></g></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M4 4L20 20M20 5V20H5" stroke="currentColor" fill="none" stroke-width="2.2"/></symbol>
+<symbol id="east" viewBox="0 0 24 24"><path d="M2 12H21M13 4L21 12L13 20" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="bars" viewBox="0 0 36 18"><path fill="currentColor" d="M7 0H13L6 18H0ZM18 0H24L17 18H11ZM29 0H35L28 18H22Z"/></symbol>
+</defs></svg>
+<div id="tunnel" hidden>
+<svg viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0L415 226H585L1000 0M0 560L415 334V226M585 226V334L1000 560M415 334H585M345 560L461 334M655 560L539 334" fill="none" stroke="currentColor" stroke-width="1.2"/><path fill="#d5ef35" d="M477 250H531L527 264L495 312H472L505 266H472Z"/></svg>
+<button id="skipIntro" data-pt="Saltar abertura">Skip intro</button></div>
+<header>
+ <a href="#home" class="logo" aria-label="CR7 home"><svg aria-hidden="true"><use href="#brand"/></svg></a>
+ <nav id="primary" aria-label="Main"><a href="#career" data-pt="Carreira">Career</a><a href="#milestones" data-pt="Momentos">Milestones</a><a href="#studio" data-pt="Estúdio">Studio</a><a href="#archive" data-pt="Arquivo">Archive</a></nav>
+ <div class="tools">
+  <div class="sound"><button id="sound" aria-pressed="false"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 8v5M6 5v10M10 1v18M14 4v12M18 7v6M22 4v12M26 8v4" stroke="currentColor" stroke-width="2"/></svg><span>Sound off</span></button>
+   <label id="volume" hidden><span>Volume</span><input type="range" min="0" max="100" value="34"></label>
+  </div>
+  <div class="language"><button id="lang" aria-label="EN · Language" aria-expanded="false"><span>EN</span><svg width="12" height="9" viewBox="0 0 12 9" aria-hidden="true"><path d="M1 2L6 7L11 2" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></button>
+   <div id="options" hidden><button data-locale="en">English</button><button data-locale="pt">Português</button></div>
+  </div>
+  <button id="menu" aria-label="Open menu"><svg viewBox="0 0 30 18" aria-hidden="true"><path d="M0 4H30M0 14H30" stroke="currentColor" stroke-width="2"/></svg></button>
+ </div>
+</header>
+<main>
+<section id="home" aria-labelledby="name">
+ <picture id="cover">
+  <source media="(max-aspect-ratio: 4/5)" srcset="assets/cover0-m.webp">
+  <img fetchpriority="high" srcset="assets/cover0-1680.webp 1680w, assets/cover0-2400.webp 2400w" sizes="100vw" src="assets/cover0-1680.webp" alt="Cristiano Ronaldo in a monochrome stadium composite, looking ahead.">
+ </picture>
+ <div class="title">
+  <div class="byline"><svg aria-hidden="true"><use href="#bars"/></svg>Cristiano Ronaldo</div>
+  <h1 id="name"><span>Beyond</span> <span>The Game<b>.</b></span></h1>
+  <a class="cta" href="#career"><span data-pt="Explorar carreira">Explore career</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+ </div>
+ <div class="footline">
+  <a class="scroll" aria-label="Scroll to discover" href="#manifesto"><svg viewBox="0 0 18 26" aria-hidden="true"><rect x="1.5" y="1" width="15" height="24" rx="7.5" stroke="currentColor" fill="none" stroke-width="1.4"/><path d="M9 6v5" stroke="currentColor" stroke-width="2"/></svg><span data-pt="Deslize para descobrir">Scroll to discover</span></a>
+  <div class="covers" role="group" aria-label="Cover portraits"><span class="count"><strong>01</strong><i></i>03</span>
+   <button aria-pressed="true" aria-label="Front portrait"><img src="assets/thumb0.webp" alt=""></button>
+   <button aria-pressed="false" aria-label="Profile portrait"><img src="assets/thumb1.webp" alt=""></button>
+   <button aria-pressed="false" aria-label="Sochi portrait"><img src="assets/thumb2.webp" alt=""></button>
+  </div>
+ </div>
+</section>
+<section id="manifesto" class="paper">
+ <div class="folio"><span data-pt="Um retrato independente">An independent portrait</span><span>CR7 &nbsp; / &nbsp; 1985 —</span></div>
+ <div class="words"><p data-pt="Ambição.">Ambition.</p><p data-pt="Disciplina.">Discipline.</p><p data-pt="Evolução.">Evolution.</p><p data-pt="Legado.">Legacy.</p></div>
+ <div class="printStudy"><img data-file="freekick" alt="Ronaldo lines up a free kick against Liverpool, 2009." loading="lazy"><div class="folio"><span>Manchester · 2009</span><button id="printToggle" aria-pressed="false">Newsprint +</button></div></div>
+</section>
+<section id="career" aria-labelledby="careerHead">
+ <div class="pinned">
+  <div class="chapterTop"><h2 class="folio" id="careerHead" data-pt="Sete capítulos">Seven chapters</h2>
+   <div id="steps"></div>
+   <div class="stepButtons"><button id="prev" aria-label="Previous chapter"><svg aria-hidden="true"><use href="#east"/></svg></button><button id="next" aria-label="Next chapter"><svg aria-hidden="true"><use href="#east"/></svg></button></div>
+  </div>
+  <div class="window"><div id="track"></div></div>
+ </div>
+</section>
+<section id="milestones" class="paper block">
+ <div class="folio"><span data-pt="O percurso em campo">The career pitch</span><button class="line" id="list" aria-pressed="false">List view</button></div>
+ <h2 class="big" data-pt="Momentos">Milestones</h2>
+ <div class="milestoneGrid">
+  <div class="map">
+  <div id="pitch">
+   <svg viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#eeeeed" stroke-opacity=".48" stroke-width="2">
+     <path d="M37 36H963V604H37ZM500 36V604M37 152H185V488H37M37 250H90V390H37M963 152H815V488H963M963 250H910V390H963M185 255Q256 320 185 385M815 255Q744 320 815 385M37 287H20V353H37M963 287H980V353H963"/>
+     <circle cx="500" cy="320" r="87"/><circle cx="500" cy="320" r="4" fill="white"/><path d="M37 64Q65 64 65 36M935 36Q935 64 963 64M37 576Q65 576 65 604M963 576Q935 576 935 604"/>
+    </g>
+    <polyline id="routeBase" fill="none" stroke="#fff" stroke-dasharray="6 9" opacity=".66" stroke-width="2"/>
+    <polyline id="route" pathLength="100" fill="none" stroke="#d5ef35" stroke-width="4" stroke-linejoin="round"/>
+   </svg>
+   <div id="points"></div>
+  </div>
+  <div id="matchList" hidden></div>
+  <div class="mapFoot"><span data-pt="Selecione um número para ler a história.">Choose a number to read the story.</span><span class="folio" id="which"></span></div>
+  </div>
+  <article id="selected" aria-live="polite"></article>
+ </div>
+</section>
+<section id="studio" class="block">
+ <div class="studioLeft">
+  <div class="folio"><span data-pt="Estúdio / Estudo de design">Studio / Design study</span></div>
+  <h2 class="big" data-pt="À lupa">Under the lens</h2>
+  <p data-pt="De longe, o sete parece impresso numa superfície lisa. Aproxime-se para ver os pontos de tinta. Rode a bola para seguir as costuras dos 32 painéis.">From the stands, the seven reads as a single shape. Look closer to see the ink dots. Turn the ball to follow the seams between its 32 panels.</p>
+  <div class="modes" role="group" aria-label="Studio view"><button data-mode="print" aria-pressed="true" data-pt="Impressão">Print</button><button data-mode="photo" aria-pressed="false" data-pt="Imagem">Still</button><button data-mode="model" aria-pressed="false" data-pt="Rodar 3D">Rotate 3D</button></div>
+  <p id="modeHint"></p>
+ </div>
+ <div class="study">
+  <div id="model"><img src="assets/ball.webp" alt="An original ivory and black studio football with a seven in gold." width="960" height="960" loading="lazy"></div>
+  <div id="controls" hidden><button data-turn="-1" aria-label="Rotate left">←</button><button id="reset" data-pt="Repor">Reset</button><button data-turn="1" aria-label="Rotate right">→</button></div>
+ </div>
+</section>
+<section id="archive" class="paper block">
+ <div class="folio"><span data-pt="Folha de contacto">Contact sheet</span><span id="total"></span></div>
+ <h2 class="big" data-pt="Arquivo">Archive</h2>
+ <div id="filters" role="group" aria-label="Filter photos"></div>
+ <div id="gallery"></div>
+</section>
+</main>
+<footer><div><a class="logo" href="#home" aria-label="CR7"><svg aria-hidden="true"><use href="#brand"/></svg></a>
+<p data-pt="Homenagem independente, sem ligação oficial a Cristiano Ronaldo ou aos seus clubes.">An independent tribute. Unaffiliated with Cristiano Ronaldo or his clubs.</p></div><button id="credit" class="line" data-pt="Fontes e créditos">Sources & credits</button><a class="line" href="#home" data-pt="Início ↑">Back to top ↑</a></footer>
+<dialog id="modal"><div class="dialogBar"><span id="dialogLabel"></span><button aria-label="Close" id="close" autofocus>×</button></div><div id="inside"></div></dialog>
+</body></html>

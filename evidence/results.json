@@ -1,0 +1,57 @@
+{
+  "320": {
+    "transfer": 434988,
+    "viewport": 320,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "360": {
+    "transfer": 434988,
+    "viewport": 360,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "390": {
+    "transfer": 434988,
+    "viewport": 390,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "768": {
+    "transfer": 434988,
+    "viewport": 768,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "844": {
+    "transfer": 664562,
+    "viewport": 844,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "1024": {
+    "transfer": 664562,
+    "viewport": 1024,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "1440": {
+    "transfer": 664562,
+    "viewport": 1440,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "1920": {
+    "transfer": 480834,
+    "viewport": 1920,
+    "heroLoaded": true,
+    "errors": []
+  },
+  "cover1440": [],
+  "pitch1440": [],
+  "photo1440": [],
+  "cover390": [],
+  "pitch390": [],
+  "photo390": [],
+  "offline": "Passed, including loaded GLB and decoded filtered photos"
+}

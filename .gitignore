@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.DS_Store
+*.blend1
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.zip

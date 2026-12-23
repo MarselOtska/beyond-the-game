@@ -1,0 +1,8 @@
+Pillow
+numpy
+opencv-python-headless
+fonttools
+brotli
+beautifulsoup4
+requests
+scipy
